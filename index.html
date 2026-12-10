@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page fit phone screens properly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WakeUp AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>⏰ WakeUp AI</h1>
+    <p class="subtitle">Your personal hype-person for mornings</p>
+
+    <!-- SETUP SCREEN: pick a time and a mood -->
+    <section id="setup-screen">
+      <label for="alarm-time">Wake me up at</label>
+      <input type="time" id="alarm-time" value="07:00">
+
+      <label for="mood">Wake-up vibe</label>
+      <select id="mood">
+        <option value="hype">🔥 Hype bro</option>
+        <option value="sweet">🍬 Katootie patootie</option>
+        <option value="drill">🪖 Drill sergeant</option>
+      </select>
+
+      <button id="set-alarm-btn" class="primary">Set alarm</button>
+      <button id="test-btn" class="secondary">Test it now</button>
+
+      <p id="status" class="status"></p>
+    </section>
+
+    <!-- RINGING SCREEN: hidden until the alarm goes off -->
+    <section id="ringing-screen" class="hidden">
+      <p id="current-line" class="big-line"></p>
+
+      <p>Prove you're awake. Solve this:</p>
+      <p id="math-question" class="math"></p>
+      <input type="number" id="math-answer" inputmode="numeric" placeholder="Your answer">
+      <button id="stop-btn" class="primary">I'm awake! Stop it</button>
+      <p id="wrong" class="wrong hidden">Nope 😤 try again, sleepyhead</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
